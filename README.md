@@ -1,9 +1,16 @@
+<div align="center">
+
 # CORTIVA
 
-Official implementation, score-fusion operators, experiment configurations, and source data for:
+**Calibrated Log-Posterior Fusion via Geometric and Scale Decoupling for Robust EEG and MEG Visual Decoding**
 
-> **Calibrated Log-Posterior Fusion via Geometric and Scale Decoupling for Robust EEG and MEG Visual Decoding**  
-> Junhan Wang, Kani Chen\* (Department of Mathematics, The Hong Kong University of Science and Technology)
+Junhan Wang, Kani Chen\*  
+*Department of Mathematics, The Hong Kong University of Science and Technology*
+
+[![arXiv](https://img.shields.io/badge/arXiv-2608.01355-b31b1b.svg)](https://arxiv.org/abs/2608.01355)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+</div>
 
 ![CORTIVA Architecture](assets/architecture.png)
 
@@ -87,10 +94,13 @@ Raw EEG/MEG recordings and THINGS stimulus images are not redistributed and shou
 Released under the MIT License (`LICENSE`); see `CITATION.cff` for citation metadata.
 
 ```bibtex
-@article{wang2026cortiva,
-  title  = {Calibrated Log-Posterior Fusion via Geometric and Scale Decoupling for Robust EEG and MEG Visual Decoding},
-  author = {Wang, Junhan and Chen, Kani},
-  year   = {2026},
-  note   = {Preprint; code and source data at https://github.com/Fuyunhan/CORTIVA}
+@misc{wang2026cortiva,
+  title         = {Calibrated Log-Posterior Fusion via Geometric and Scale Decoupling for Robust EEG and MEG Visual Decoding},
+  author        = {Wang, Junhan and Chen, Kani},
+  year          = {2026},
+  eprint        = {2608.01355},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2608.01355}
 }
 ```
