@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use CORTIVA, please cite the accompanying paper."
+title: "Calibrated Log-Posterior Fusion via Geometric and Scale Decoupling for Robust EEG and MEG Visual Decoding"
+type: software
+authors:
+  - family-names: "Wang"
+    given-names: "Junhan"
+    affiliation: "Department of Mathematics, The Hong Kong University of Science and Technology"
+  - family-names: "Chen"
+    given-names: "Kani"
+    affiliation: "Department of Mathematics, The Hong Kong University of Science and Technology"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/Fuyunhan/CORTIVA"
+keywords:
+  - score-level fusion
+  - log-linear opinion pool
+  - geometric and scale decoupling
+  - eeg-meg-visual-decoding
+  - fault-tolerant fusion
+  - test-time temporal alignment

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install
+        run: python -m pip install -e ".[test,dev]"
+      - name: Lint
+        run: python -m ruff check src scripts tests examples
+      - name: Test
+        run: python -m pytest -q
+      - name: Reproduce metrics
+        run: python scripts/reproduce_metrics.py
+      - name: Smoke checks
+        run: |
+          python examples/quickstart.py
+          python scripts/smoke_eval.py

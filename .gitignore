@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Environments and editors
+.venv/
+venv/
+.idea/
+.vscode/
+*.swp
+
+# Local experiment assets
+external_inputs/
+data/
+datasets/
+checkpoints/
+weights/
+outputs/
+figure_staging_final_publication/
+runs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.tar
+*.tar.gz
+*.zip
+
+# Operating systems
+.DS_Store
+Thumbs.db

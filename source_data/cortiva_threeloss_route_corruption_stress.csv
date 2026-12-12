@@ -1,0 +1,13 @@
+scenario,noise_sigma_ratio,EntropyWeighted_PoE,LinearPool_Prob,MarginWeighted_PoE,Uniform_PoE,ZScore_Sum
+EPR_corrupted,0.0,69.17,73.18,72.72,74.58,73.86
+EPR_corrupted,1.0,31.4,54.26,47.24,49.93,62.23
+EPR_corrupted,2.0,13.7,45.64,26.21,24.82,54.09
+EPR_corrupted,3.0,7.71,42.12,15.25,13.59,51.06
+EPR_corrupted,5.0,3.78,39.12,6.7,5.96,47.92
+EPR_corrupted,8.0,2.18,37.44,2.73,3.0,46.31
+SAR_corrupted,0.0,69.17,73.18,72.72,74.58,73.86
+SAR_corrupted,1.0,48.66,61.6,55.65,58.04,62.66
+SAR_corrupted,2.0,26.46,53.98,36.95,34.3,55.16
+SAR_corrupted,3.0,16.3,50.26,24.07,20.76,52.44
+SAR_corrupted,5.0,8.4,47.12,11.63,9.56,49.44
+SAR_corrupted,8.0,4.37,44.93,5.0,4.41,48.16

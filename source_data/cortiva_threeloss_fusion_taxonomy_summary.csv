@@ -1,0 +1,16 @@
+rule,top1_mean,top1_sd,top1_ci95_low,top1_ci95_high,top5_mean,mean_rank,delta_vs_uniform_poe_pp,p_signflip_vs_uniform
+CORTIVA_Uniform_PoE,74.58,6.23,70.92,78.2,95.56,1.821,-0.0,1.0
+Late_Uncalibrated_RawCosineSum,74.38,6.02,70.81,77.85,95.4,1.845,-0.2,0.46875
+Late_ZScore_NormalizedSum,73.86,6.62,69.95,77.69,95.65,1.798,-0.72,0.00586
+Late_MarginWeighted_PoE,73.63,6.13,70.04,77.21,95.3,1.923,-0.95,0.00977
+Pair_CVR_EPR_Uniform,73.21,6.72,69.26,77.13,94.78,1.904,-1.37,0.0625
+Late_LinearPool_SoftmaxProb,73.18,6.51,69.41,77.04,94.51,1.931,-1.4,0.06641
+Late_RRF_k10_Uniform,71.92,7.23,67.67,76.11,95.38,1.867,-2.66,0.00391
+Late_Borda_NegRank_Uniform,70.12,6.99,66.02,74.16,94.85,1.933,-4.46,0.00195
+Late_EntropyWeighted_PoE,69.87,6.75,65.91,73.83,92.43,2.461,-4.71,0.00195
+Pair_SAR_CVR_Uniform,69.65,7.33,65.37,73.88,94.56,1.99,-4.93,0.00195
+Pair_SAR_EPR_Uniform,69.3,6.11,65.69,72.86,92.99,2.299,-5.28,0.00195
+Single_SAR,64.34,7.43,60.07,68.79,90.7,2.64,-10.24,0.00195
+Late_MaxScore_Rule,62.88,6.92,58.86,66.98,90.4,2.616,-11.7,0.00195
+Single_EPR,62.51,6.86,58.53,66.6,89.5,2.989,-12.07,0.00195
+Single_CVR,57.97,8.02,53.49,62.8,88.44,2.961,-16.61,0.00195

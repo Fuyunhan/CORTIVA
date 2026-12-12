@@ -1,0 +1,6 @@
+condition,top1_pct,top5_pct,top1_wins,top5_wins,top1_p_greater,top5_p_greater
+CORTIVA positive endpoint,72.6,95.1,,,,
+Label-column permutation,0.55859375,2.575,10,10,0.0009765625,0.0009765625
+Frontal-input control,0.55,2.25,10,10,0.0009765625,0.0009765625
+Pre-stimulus-input control,0.55,2.35,10,10,0.0009765625,0.0009765625
+200-way chance scale,0.5,2.5,,,,

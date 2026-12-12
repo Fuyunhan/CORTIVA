@@ -1,0 +1,4 @@
+metric,label,n_subjects,optimization_seed_count,mean,sd,se,ci95_low,ci95_high,min,median,max,ci_method
+top1_pct,Top-1 retrieval,10,5,73.530000,6.587201,2.083056,69.620000,77.330000,63.900000,74.900000,81.500000,"participant bootstrap after averaging five optimization seeds; 100,000 resamples"
+top5_pct,Top-5 retrieval,10,5,95.310000,2.374143,0.750770,93.810000,96.560000,89.800000,95.650000,97.600000,"participant bootstrap after averaging five optimization seeds; 100,000 resamples"
+mean_rank,Mean rank,10,5,1.841700,0.371597,0.117509,1.654197,2.082902,1.493000,1.732500,2.749000,"participant bootstrap after averaging five optimization seeds; 100,000 resamples"

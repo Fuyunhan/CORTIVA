@@ -1,0 +1,15 @@
+resource_or_operation,value,unit,derivation,scope
+EEG input per query,"63 x 250 = 15,750",float32 values,Channel-by-time tensor after four-observation averaging,Online
+Trainable surface,"13,791,777",parameters per participant,"Final encoder blocks, prediction heads, and router",Training
+Query router,"1,581,059",parameters,"LayerNorm(3,072) + Linear(3,072,512) + Linear(512,3)",Training and online
+Router dense operations,"1,574,400",multiply-accumulates per query,"3,072 x 512 + 512 x 3",Online
+Frozen candidate banks,"3 x 200 x 1,024 = 614,400",float32 values (2.344 MiB),Three route-specific candidate matrices,Online
+Candidate dot products,"614,400",multiply-accumulates per query,"3 routes x 200 candidates x 1,024 dimensions",Online
+Fitting input,"14,540 x 63 x 250",float32 values (873.585 MiB),Uncompressed participant-specific fitting tensor,Training
+Validation input,"2,000 x 63 x 250",float32 values (120.163 MiB),Object-disjoint checkpoint and fusion-selection tensor,Validation only
+Optimization budget,"38 batches/epoch; at most 2,280 updates",updates per participant,"ceil(14,540 / 384) x 60; early stopping patience 5",Training
+Confidence search,6 x 3 = 18,configurations per participant,Alpha and confidence-temperature grid,Validation only
+Recorded campaign wall time,27850.958 s (7.74 h),50 participant-seed models,Sum of archived start/completion intervals for seeds 2026--2030,Run record
+Numerical precision,float32,no mixed precision,Reported endpoint runner,Training and online
+Measured frozen inference batch 1,"6.30 ms median; 0.22 ms IQR; 92.26 MiB peak allocated; 7.83 MiB incremental",Sub01 seed-2026 on RTX 4080 SUPER,"100 warm-up and 1,000 timed device-resident iterations; candidate banks resident; offline visual extraction excluded",Online
+Measured frozen inference batch 200,"14.22 ms median; 0.12 ms IQR; 663.83 MiB peak allocated; 564.65 MiB incremental",Sub01 seed-2026 on RTX 4080 SUPER,"100 warm-up and 300 timed device-resident iterations; candidate banks resident; offline visual extraction excluded",Online

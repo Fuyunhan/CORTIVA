@@ -1,0 +1,11 @@
+name: cortiva
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - pytorch>=2.6
+  - pip
+  - pip:
+      - -e .[test]

@@ -1,0 +1,47 @@
+{
+  "method": "CORTIVA",
+  "dataset": "THINGS-MEG",
+  "evaluation": "200-way within-participant zero-shot retrieval",
+  "participants": ["sub-01", "sub-02", "sub-03", "sub-04"],
+  "seeds": [2026, 2027, 2028, 2029, 2030, 2031],
+  "input": {
+    "sensors": 271,
+    "window_ms": [0, 1000],
+    "sampling_rate_hz": 200,
+    "samples": 200,
+    "test_repetitions_averaged": 12,
+    "sensor_normalization": "participant_wise_fit_only"
+  },
+  "data_split": {
+    "train_concepts": 1654,
+    "selection_fit_concepts": 1454,
+    "selection_validation_concepts": 200,
+    "test_concepts": 200,
+    "full_data_refit": true
+  },
+  "model": {
+    "routes": ["sar", "cvr", "epr"],
+    "score_space_dim": 512,
+    "sar_cvr_backbone": "EEGProject",
+    "epr_backbone": "TSConv",
+    "dropout": 0.1
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 1e-4,
+    "weight_decay": 1e-4,
+    "batch_size": 1024,
+    "sar_warmup_epochs": 15,
+    "max_epochs": 60,
+    "early_stopping_patience": 12,
+    "temporal_smoothing_kernel": 5,
+    "temporal_smoothing_prob": 0.3,
+    "selection_metric": "validation_mean_rank"
+  },
+  "fusion": {
+    "extra_parameters": 0,
+    "stationary_rule": "uniform_poe",
+    "fault_tolerant_rule": "row_zscore",
+    "temporal_alignment": "peak_energy_ttsa"
+  }
+}

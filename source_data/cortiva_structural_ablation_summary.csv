@@ -1,0 +1,5 @@
+variant,disabled_route,participant_count,optimization_seed_count,mean_top1_pct,mean_top5_pct,mean_rank,delta_top1_vs_full_pct_points,delta_top5_vs_full_pct_points,delta_mean_rank_vs_full,evidence_contract
+full_cortiva_reference,none,10,5,73.53,95.31,1.8417,0.0,0.0,0.0,five-seed e60; participant-first after averaging optimization seeds
+no_cvr,cvr,10,5,68.06,92.28,2.4269000000000003,-5.469999999999999,-3.030000000000001,0.5852000000000004,five-seed e60; participant-first after averaging optimization seeds
+no_epr,epr,10,5,68.13,94.05,2.0986000000000002,-5.400000000000006,-1.2600000000000051,0.25690000000000035,five-seed e60; participant-first after averaging optimization seeds
+no_sar,sar,10,5,72.58,94.61,1.9162,-0.9500000000000028,-0.7000000000000028,0.07450000000000001,five-seed e60; participant-first after averaging optimization seeds

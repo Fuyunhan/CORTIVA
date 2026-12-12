@@ -1,0 +1,53 @@
+{
+  "method": "CORTIVA",
+  "dataset": "THINGS-EEG2",
+  "evaluation": "200-way within-participant zero-shot retrieval",
+  "participants": [
+    "sub-01", "sub-02", "sub-03", "sub-04", "sub-05",
+    "sub-06", "sub-07", "sub-08", "sub-09", "sub-10"
+  ],
+  "seeds": [2026, 2027, 2028, 2029, 2030],
+  "input": {
+    "channels": 63,
+    "window_ms": [0, 500],
+    "sampling_rate_hz": 500,
+    "samples": 250,
+    "test_sessions_averaged": 4
+  },
+  "data_split": {
+    "fit_concepts": 1454,
+    "validation_concepts": 200,
+    "test_concepts": 200,
+    "concept_disjoint": true
+  },
+  "model": {
+    "routes": ["sar", "cvr", "epr"],
+    "score_space_dim": 1024,
+    "residual_head": {
+      "hidden_dim": 1024,
+      "activation": "GELU",
+      "dropout": 0.1,
+      "zero_initialized_output": true
+    }
+  },
+  "training": {
+    "objective": "three_route_bidirectional_infonce",
+    "loss_terms": 3,
+    "optimizer": "AdamW",
+    "betas": [0.9, 0.999],
+    "batch_size": 384,
+    "base_learning_rate": 2e-5,
+    "head_learning_rate": 2e-4,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "max_epochs": 60,
+    "early_stopping_patience": 5,
+    "selection_metric": "validation_total_loss"
+  },
+  "fusion": {
+    "extra_parameters": 0,
+    "stationary_rule": "uniform_poe",
+    "fault_tolerant_rule": "row_zscore",
+    "temporal_alignment": "peak_energy_ttsa"
+  }
+}
